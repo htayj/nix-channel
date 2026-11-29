@@ -214,6 +214,27 @@
         "type": "github"
       }
     },
+    "kimi-code": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795693170,
+        "narHash": "sha256-vfZ5PmQiSkDTl/g2J1QaiQtHBZY7P1W5mXzDoblWcs4=",
+        "owner": "MoonshotAI",
+        "repo": "kimi-code",
+        "rev": "62402f173c5a838a1c1f8fa263b637a22486fa39",
+        "type": "github"
+      },
+      "original": {
+        "owner": "MoonshotAI",
+        "repo": "kimi-code",
+        "rev": "62402f173c5a838a1c1f8fa263b637a22486fa39",
+        "type": "github"
+      }
+    },
     "m3shapes": {
       "inputs": {
         "nixpkgs": [
@@ -413,6 +434,7 @@
       "inputs": {
         "autolith": "autolith",
         "eca": "eca",
+        "kimi-code": "kimi-code",
         "m3shapes": "m3shapes",
         "mudpuppy": "mudpuppy",
         "nixpkgs": "nixpkgs_5"
